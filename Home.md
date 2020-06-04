@@ -39,5 +39,6 @@ To get started with the Axway API-Management CLI read more: [How to get started]
 |**export**|Exports one or more applications from a running API-Manager | 
 
 # More information
-You may read the following section to learn more about different concepts the API-Manager CLI is using  
-[Concepts](https://github.com/Axway-API-Management-Plus/apim-cli/wiki/8.-Concepts)
+You may read the [Concepts](https://github.com/Axway-API-Management-Plus/apim-cli/wiki/8.-Concepts) section to learn more about different concepts/approaches the API-Manager CLI is using to understand how it works and make the best out of it.  
+
+If you have a question you cannot find an answer in the docs, check the [FAQ](https://github.com/Axway-API-Management-Plus/apim-cli/wiki/FAQ).
