@@ -40,4 +40,4 @@ To get started with the Axway API-Management CLI read more: [How to get started]
 
 # More information
 You may read the following section to learn more about different concepts the API-Manager CLI is using  
-[Concepts](https://github.com/Axway-API-Management-Plus/apim-cli/wiki/8.-Concepts
+[Concepts](https://github.com/Axway-API-Management-Plus/apim-cli/wiki/8.-Concepts)
