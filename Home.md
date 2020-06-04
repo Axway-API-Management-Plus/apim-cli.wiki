@@ -26,10 +26,17 @@ Only if APIs are deployed efficiently and through a controlled workflow they can
 To get started with the Axway API-Management CLI read more: [How to get started](https://github.com/Axway-API-Management-Plus/apim-cli/wiki/1.-How-to-get-started)
 
 # Supported commands
-
-## APIs
+## APIs 
+| Command       | Comment | 
+| :---        | :---  |
+|**import**|Replicates an API into the API-Manager |  
+|**export**|Exports one or more APIs from a running API-Manager |  
 
 ## Applications
+| Command       | Comment | 
+| :---        | :---  |
+|**import**|Replicates an application into the API-Manager |  
+|**export**|Exports one or more applications from a running API-Manager | 
 
 # More information
 
