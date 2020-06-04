@@ -39,11 +39,5 @@ To get started with the Axway API-Management CLI read more: [How to get started]
 |**export**|Exports one or more applications from a running API-Manager | 
 
 # More information
-
-[Control environments](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/5.-Environment-property-files) - Make use of Environment-Files to control configuration of different stages/environments.
-
-[Integrate with Jenkins](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/9.-Jenkins-Integration-with-GitHub-&-Bitbucket) - Use Jenkins in combination with Bitbucket/GitHub to automate your pipeline.
-
-[Additional information](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/7.-Misc) some additional information. How to debug, some kind of roadmap, Integration with Stoplight
-
-[Generate reports of your API-Manager registry](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/8.-API-Manager-Report-tool) - For instance understand which Custom-Policies are used by which APIs.
+You may read the following section to learn more about different concepts the API-Manager CLI is using  
+[Concepts](https://github.com/Axway-API-Management-Plus/apim-cli/wiki/8.-Concepts
