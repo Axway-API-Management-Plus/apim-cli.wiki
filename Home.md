@@ -23,7 +23,7 @@ Learn more about the staging concept the API-Management CLI provides. [Staging-C
 Only if APIs are deployed efficiently and through a controlled workflow they can be updated regularly right from the very first version, which might be only the API-Design or a Mock. This workflow should be repeatable and include unit and integration tests. Therefore the API management solution should be integrated into a CI/CD pipeline.
 
 ## Get started
-[How to get started](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/1.-How-to-get-started) - Learn where to get Swagger-Promote and how to use it
+To get started with the Axway API-Management CLI read more: [How to get started](https://github.com/Axway-API-Management-Plus/apim-cli/wiki/1.-How-to-get-started)
 
 # Supported commands
 
