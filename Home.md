@@ -6,6 +6,10 @@ For entities, such as APIs, Applications it basically provides the ability to de
 To achieve this the tool compares the __desired__- with the __actual__-state and performs all necessary actions, using the API-Manager REST-API, to replicate the desired state into the API-Manager. 
 Also it supports basic administrative task, such as approving an API, deleting an application or display organizations.  
 
+To get an overview you may watch this 6 minutes video:
+[![API-Management CLI](https://img.youtube.com/vi/GWAm1VxKUgo/2.jpg)](https://www.youtube.com/watch?v=GWAm1VxKUgo)
+
+
 ## Concepts and motivation
 
 ### Seamless integration
