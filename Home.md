@@ -31,7 +31,7 @@ To get started with the Axway API-Management CLI read more: [How to get started]
 | :---        | :---  |
 |**import**|Replicates an API into the API-Manager |  
 |**export**|Exports one or more APIs from a running API-Manager |  
-|**list**|Get a list of APIs incl. dependencies to some important dependencies (e.g. used policies) |  
+|**list**|Get a list of APIs incl. some important dependencies (e.g. used policies) |  
 
 ## Applications
 | Command       | Comment | 
