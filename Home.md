@@ -30,15 +30,15 @@ To get started with the Axway API-Management CLI read more: [How to get started]
 | Command       | Comment | 
 | :---        | :---  |
 |**import**|Replicates an API into the API-Manager |  
-|**export**|Exports one or more APIs from a running API-Manager |  
-|**list**|Get a list of APIs incl. some important dependencies (e.g. used policies) |  
+|**delete**|Delete one or more APIs from the API-Manager |  
+|**publish**|Publish one or more APIs in the API-Manager |  
+|**get**|Get a number of APIs in different formats and having the option to filter them |  
 
 ## Applications
 | Command       | Comment | 
 | :---        | :---  |
 |**import**|Replicates an application into the API-Manager |  
-|**export**|Exports one or more applications from a running API-Manager | 
-|**list**|Get a list of applications enriched with information such as is a quota configured |  
+|**get**|Get a number of applications in different formats and having the option to filter them |  
 
 # More information
 You may read the [Concepts](https://github.com/Axway-API-Management-Plus/apim-cli/wiki/8.-Concepts) section to learn more about different concepts/approaches the API-Manager CLI is using to understand how it works and make the best out of it.  
