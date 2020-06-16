@@ -25,20 +25,12 @@ Only if APIs are deployed efficiently and through a controlled workflow they can
 ## Get started
 To get started with the Axway API-Management CLI read more: [How to get started](https://github.com/Axway-API-Management-Plus/apim-cli/wiki/1.-How-to-get-started)
 
-# Supported commands
-## APIs 
-| Command       | Comment | 
-| :---        | :---  |
-|**import**|Replicates an API into the API-Manager |  
-|**delete**|Delete one or more APIs from the API-Manager |  
-|**publish**|Publish one or more APIs in the API-Manager |  
-|**get**|Get a number of APIs in different formats and having the option to filter them |  
-
-## Applications
-| Command       | Comment | 
-| :---        | :---  |
-|**import**|Replicates an application into the API-Manager |  
-|**get**|Get a number of applications in different formats and having the option to filter them |  
+# Supported entities
+As of today you can manage the following entities with the CLI:  
+- APIs
+  - Learn more how to [manage your APIs](https://github.com/Axway-API-Management-Plus/apim-cli/wiki/2.-Manage-your-APIs)
+- Applications
+  - Learn more how to [manage your applications](https://github.com/Axway-API-Management-Plus/apim-cli/wiki/3.-Manage-your-Applications)
 
 # More information
 You may read the [Concepts](https://github.com/Axway-API-Management-Plus/apim-cli/wiki/8.-Concepts) section to learn more about different concepts/approaches the API-Manager CLI is using to understand how it works and make the best out of it.  
