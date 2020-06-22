@@ -1,4 +1,11 @@
-### What is the difference between apimanager-promote & swagger-promote?
+### Why should I use the APIM-CLI and not the API-Manager REST-API directly?
+
+The API manager REST API is, as you probably know, designed to drive the API-Manager Web-UI and this basically controls the logic behind it. A consequence of this is that you would have to make n-API calls, for example to register an API, publish it, grant rights, manage quotas and subscribe applications.  
+The CLI aims to encapsulate the orchestration of these necessary API calls and to execute all necessary API calls to bring the desired state into the actual state.  
+It therefore simplifies the management of APIs and applications without having to worry about the internals.  
+It is planned to make some of the functions of the APIM-CLI exposed as REST-API.
+
+### What is the difference between apimanager-promote & the APIM-CLI?
 
 The major difference is that the starting-point of your CI/CD-Pipeline:
 With apimanager-promote you need to use an API-Manager to manage your APIs, which is an additional overhead to API-Developers to do. They don't want to manage their APIs separately to make them compatible with the API-Manager.
