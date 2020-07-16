@@ -7,7 +7,7 @@ To achieve this the tool compares the __desired__- with the __actual__-state and
 Also it supports basic administrative task, such as approving an API, deleting an application or display organizations.  
 
 To get an overview how this works you may watch this 6 minutes video:  
-[![API-Management CLI](https://img.youtube.com/vi/MUbx4m9EtpY/0.jpg)](https://www.youtube.com/watch?v=GWAm1VxKUgo)
+[![API-Management CLI](https://img.youtube.com/vi/0BvEcW1OuDE/0.jpg)](https://youtu.be/0BvEcW1OuDE)
 
 
 ## Concepts and motivation
