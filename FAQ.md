@@ -39,18 +39,18 @@ There are many reasons why it's better to start with the Swagger-File:
   - there are many useful tools out there, but non of these will work with the Custom Export-Dat file
 
 In one sentence I would say:
-With Swagger Promote your CI/CD pipeline starts with the API (the Swagger-File + Config) itself and it can be registered directly & repeatable into the API-Management platform. This streamlines the API-Lifecycle dramatically.
+With the APIM-CLI your CI/CD pipeline starts with the API (the Swagger-File + Config) itself and it can be registered directly & repeatable into the API-Management platform. This streamlines the API-Lifecycle dramatically.
 
 ### Can I use it on Windows & Linux?
-Yes, as long as the Operating-System provides a Java-Runtime (JAVA_HOME set) Swagger-Promote can be used. And of course, the host must have access to the API-Manager.
+Yes, as long as the Operating-System provides a Java-Runtime (JAVA_HOME set) the CLI can be used. And of course, the host must have access to the API-Manager.
 
-### How to do swagger promote for multiple APIs?
-Swagger-Promote as the core component is **not** supposed to handle multiple APIs in one execution.
+### How to import multiple APIs?
+The CLI doesn't support to import multiple APIs in one execution.
 
-If you need to process multiple APIs, I recommend to write your own wrapper (e.g. Shell-Script), which may iterate over a directory/list/etc. and calls Swagger-Promote for each API individually.
+If you need to process multiple APIs, I recommend to write your own wrapper (e.g. Shell-Script), which may iterate over a directory/list/etc. and calls the CLI for each API individually.
 
 ### Can I download the API-Definition from a Mutual-SSL protected URL?
-Yes, since version 1.6.3 this is possible. You need to provide the following details when calling Swagger-Promote:  
+Yes, this is possible. You need to provide the following details when calling the CLI:  
 ```
 -Djavax.net.ssl.keyStore=</path/to/keystore.jks>  
 -Djavax.net.ssl.keyStorePassword=  
@@ -66,8 +66,8 @@ Most of the time this error is caused by the API-Manager when trying to import a
 **HTTPS-Post is not reachable**  
 If the HTTPS-Host, given in the Swagger-File, can't be reached you get that error. For instance, the Swagger-File contains any Development-System not reachable from the production environment.    
 To workaround this problem do the following:  
-- Use the configuration option: `backendBasepath` to define a valid host, that is reachable from that environment. [Learn more](https://github.com/Axway-API-Management-Plus/apimanager-swagger-promote/wiki/2.-API-Configuration#parameter-backendbasepath)   
-With that, Swagger-Promote will adjust the Swagger-File before importing it into the API-Manager. Hence, the import should work.  
+- Use the configuration option: `backendBasepath` to define a valid host, that is reachable from that environment. [Learn more](https://github.com/Axway-API-Management-Plus/apim-cli/wiki/2.1.2-API-Configuration-file#parameter-backendbasepath)   
+With that, the CLI will adjust the Swagger-File before importing it into the API-Manager. Hence, the import should work.  
   
 **When using a proxy for downstream communication**  
 If your API-Management platform requires a proxy-connection to reach HTTPS-Downstream servers do the following:  
