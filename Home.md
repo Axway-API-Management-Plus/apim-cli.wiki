@@ -28,11 +28,13 @@ To get started with the Axway API-Management CLI read more: [How to get started]
 # Supported entities
 As of today you can manage the following entities with the CLI:  
 - APIs
-  - Learn more how to [manage your APIs](https://github.com/Axway-API-Management-Plus/apim-cli/wiki/2.-Manage-your-APIs)
+  - Learn more how to [manage your APIs](https://github.com/Axway-API-Management-Plus/apim-cli/wiki/2.-Manage-APIs)
 - Applications
-  - Learn more how to [manage your applications](https://github.com/Axway-API-Management-Plus/apim-cli/wiki/3.-Manage-your-Applications)
+  - Learn more how to [manage your applications](https://github.com/Axway-API-Management-Plus/apim-cli/wiki/3.-Manage-Applications)
 - Organizations
-  - Learn more how to [manage your organizations](https://github.com/Axway-API-Management-Plus/apim-cli/wiki/4.-Manage-your-Organizations)
+  - Learn more how to [manage your organizations](https://github.com/Axway-API-Management-Plus/apim-cli/wiki/4.-Manage-Organizations)
+- Users
+  - Learn more how to [manage your users](https://github.com/Axway-API-Management-Plus/apim-cli/wiki/5.-Manage-Users)
 
 # More information
 You may read the [Concepts](https://github.com/Axway-API-Management-Plus/apim-cli/wiki/8.-General-Concepts) section to learn more about different concepts/approaches the API-Manager CLI is using to understand how it works and make the best out of it.  
