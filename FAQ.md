@@ -75,3 +75,12 @@ If your API-Management platform requires a proxy-connection to reach HTTPS-Downs
 - set the option replaceHostInSwagger to false (to avoid the Swagger-File is adjusted before importing it)
 - set the parameter: `backendBasepath` to the valid HTTPS-Host 
 With that, the API-Manager during import will no longer trying to download the server-certificates, but the correct downstream host is finally configured in the Frontend-API.
+
+### Are APIs updated with Zero-Downtime?
+It depends on the configuration of the parameter: `zeroDowntimeUpdate`  
+If a published API can be updated without the need to re-import the backend API (e.g. changing a policy, tags, etc.), the frontend API is unpublished, changed and then republished.  
+This process only takes a few seconds, but technically leads to a short downtime for consumers. The advantage is that in this mode the API-ID and runtime quotas of applications are preserved. This is the NEW default behavior since version 1.3.0.  
+  
+However, you can set the toggle `zeroDowntimeUpdate` to true to update APIs with zero downtime as before. 
+That means that when updating a published API, the CLI always creates a completely new API (by Re-Importing the Backend-API, creating the Frontend-API), configures it according to the old API and finally clients are switched to the new API. This new API then has a new ID and runtime quotas are lost. The configured quotas are transferred to the new API.  
+See the file [env.properties.sample](https://github.com/Axway-API-Management-Plus/apim-cli/blob/develop/modules/apim-adapter/assembly/conf/env.properties.sample) how to set this parameter. It's also possible to give this parameter as a normal command line parameter. 
