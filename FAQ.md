@@ -72,9 +72,9 @@ With that, the CLI will adjust the Swagger-File before importing it into the API
 **When using a proxy for downstream communication**  
 If your API-Management platform requires a proxy-connection to reach HTTPS-Downstream servers do the following:  
 - define a plain downstream server in your Swagger-File (e.g. http://any.host.com). This might be even a non-existing host
-- set the option replaceHostInSwagger to false (to avoid the Swagger-File is adjusted before importing it)
-- set the parameter: `backendBasepath` to the valid HTTPS-Host 
-With that, the API-Manager during import will no longer trying to download the server-certificates, but the correct downstream host is finally configured in the Frontend-API.
+- set the option `replaceHostInSwagger` to false (to avoid the Swagger-File is adjusted before importing it)
+- set the parameter: `backendBasepath` to the valid HTTPS-Host  
+With that, the API-Manager during import will no longer try to download the server-certificates, but the correct downstream host is finally configured in the Frontend-API. As the certificates are not downloaded anymore, they must be configured the API-Configuration file.  
 
 ### Are APIs updated with Zero-Downtime?
 It depends on the configuration of the parameter: `zeroDowntimeUpdate`  
