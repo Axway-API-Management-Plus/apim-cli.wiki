@@ -37,6 +37,8 @@ As of today you can manage the following entities with the CLI:
   - Learn more how to [manage your users](https://github.com/Axway-API-Management-Plus/apim-cli/wiki/5.-Manage-Users)
 - API-Manager Settings
   - Learn how control your [API-Manager Settings](https://github.com/Axway-API-Management-Plus/apim-cli/wiki/6.-API-Manager-Settings)
+- Generate API Configuration Template from Open API
+  - Learn more how to [Generate api-config.json Template](https://github.com/Axway-API-Management-Plus/apim-cli/wiki/10.-Create-API-configuration-file-from-OpenAPI-specification)
 
 # More information
 You may read the [Concepts](https://github.com/Axway-API-Management-Plus/apim-cli/wiki/8.-General-Concepts) section to learn more about different concepts/approaches the API-Manager CLI is using to understand how it works and make the best out of it.  
